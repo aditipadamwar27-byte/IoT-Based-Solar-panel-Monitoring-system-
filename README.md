@@ -61,14 +61,7 @@ Future Enhancements -
 - Power Consumption Analysis
 
 Project Images
-
-(Add project setup images here)
-
----
-
-Demonstration Video
-
-(Add YouTube or Google Drive video link here)
+<img width="1600" height="1242" alt="Actual setup 1" src="https://github.com/user-attachments/assets/1fdd2026-f9b7-4c03-8c99-b91c0875430c" />
 
 
 Author -
